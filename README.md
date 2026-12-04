@@ -16,11 +16,13 @@ Open http://127.0.0.1:4173.
 
 ## Update
 
-- Edit biography, publications, contributions, dates, and awards in `index.html`.
+- Edit biography, publications, dates, and awards in `index.html`.
 - Change typography, colors, and responsive layout in `styles.css`.
 - Replace `assets/muhe-cai-cv.pdf` when the CV changes.
 - Keep citation records in `assets/publications.bib` in sync with the CV.
-- Publication status is recorded as supplied in the CV. SG2Dex is submitted to ICRA 2027; it is not listed as accepted.
+- SG2Dex’s submission status is intentionally omitted from the homepage.
+
+The footer automatically displays the latest modification time of the page and its linked local assets (CSS, JavaScript, photo, CV, citations, and favicon), formatted in Asia/Shanghai time. It checks on page load and when the tab becomes visible again, using lightweight same-origin HEAD requests and the [Last-Modified response header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Last-Modified). The local Python server returns filesystem modification times; hosting services may return deployment times instead. If no valid timestamp is available, the label stays hidden instead of showing the current visit time. The standalone CV source outside the site must still be copied into `assets` when it changes.
 
 ## Hosting
 
@@ -28,16 +30,14 @@ Designed for https://tsai0052.github.io/ using GitHub Pages from the root of the
 
 ## Content sources
 
-Biography, education, research contributions, awards, and publication status come from the supplied English CV (`backbone_en/main.tex`, `main.pdf`, and `pub.bib`). The previous homepage was not used as a content or design source.
+Biography, education, awards, and publication metadata come from the supplied English CV (`backbone_en/main.tex`, `main.pdf`, and `pub.bib`). The user’s subsequent corrections take precedence, including the third-year status and current research focus. The previous homepage was not used as a content or design source.
 
 Official references for paper metadata and resource links:
 
 - [AT-VLA on arXiv](https://arxiv.org/abs/2605.07308)
-- [AT-VLA project](https://sites.google.com/view/at-vla)
+- [SG2Dex project](https://sg2dex.caicai0052.workers.dev/)
 - [AT-VLA code](https://github.com/clorislili/AT-VLA)
 - [Imagine2Act on arXiv](https://arxiv.org/abs/2509.17125)
 - [Imagine2Act project](https://sites.google.com/view/imagine2act)
 - [Imagine2Act code](https://github.com/LiangHeng121/Imagine2Act)
 - [Hao Dong’s academic homepage](https://zsdonghao.github.io/)
-
-The decorative surface illustration is an original SVG, not a visualization of experimental results.
