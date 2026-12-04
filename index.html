@@ -1,66 +1,179 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhe Cai | Personal Homepage</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 850px;
-      margin: 60px auto;
-      padding: 0 20px;
-      line-height: 1.7;
-      color: #222;
-    }
-    h1 {
-      font-size: 42px;
-      margin-bottom: 5px;
-    }
-    h2 {
-      margin-top: 40px;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 6px;
-    }
-    a {
-      color: #0066cc;
-      text-decoration: none;
-    }
-    .subtitle {
-      color: #666;
-      font-size: 18px;
-    }
-    .project {
-      margin-bottom: 20px;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f6">
+  <meta name="description" content="Muhe Cai is a Computer Science undergraduate at Peking University, working on robot learning, tactile sensing, and dexterous manipulation.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhe Cai — Robot Learning">
+  <meta property="og:description" content="Learning to interact with the physical world through vision, language, and touch. Research, publications, and background.">
+  <meta property="og:url" content="https://tsai0052.github.io/">
+  <title>Muhe Cai — Robot Learning</title>
+  <link rel="canonical" href="https://tsai0052.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <h1>Muhe Cai</h1>
-  <p class="subtitle">Student · English Literature · Robotics AI</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="wordmark" href="#home" aria-label="Muhe Cai, home">mc<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cv" href="assets/muhe-cai-cv.pdf" target="_blank" rel="noopener">CV <span class="file-label">PDF</span></a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>About Me</h2>
-  <p>
-    Hi, I’m Muhe Cai. I’m interested in English literature, robotics AI,
-    short-form video culture, and human-computer interaction.
-  </p>
+  <main id="main" class="wrap">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Peking University <span class="separator">/</span> Computer Science</p>
+        <h1 id="hero-title">Muhe Cai<span class="name-period">.</span></h1>
+        <p class="hero-statement">Learning to interact with<br>the <em>physical world.</em></p>
+        <p class="hero-intro">I’m an undergraduate at Yuanpei College, Peking University. My research explores how robots learn through vision, language, and touch, with a focus on dexterous manipulation.</p>
+        <div class="hero-links">
+          <a class="button" href="assets/muhe-cai-cv.pdf" target="_blank" rel="noopener">Curriculum vitae <span>PDF</span></a>
+          <a class="text-link" href="mailto:caimuhe@stu.pku.edu.cn">Email</a>
+          <a class="text-link" href="https://github.com/Tsai0052" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-coordinate">VISION / LANGUAGE / TOUCH</div>
+        <svg class="contact-field" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="surface-glow"><stop stop-color="#dce8de" stop-opacity=".8"/><stop offset="1" stop-color="#f8f9f6" stop-opacity="0"/></radialGradient>
+            <clipPath id="sphere-clip"><circle cx="201" cy="196" r="126"/></clipPath>
+          </defs>
+          <circle cx="201" cy="196" r="166" fill="url(#surface-glow)"/>
+          <g stroke="#cfd7ce" stroke-width=".7">
+            <path d="M28 298 354 109M46 80 364 265M201 26V369" stroke-dasharray="3 6"/>
+            <ellipse cx="201" cy="292" rx="161" ry="49" transform="rotate(-15 201 292)"/>
+            <path d="M25 292h10m-5-5v10M355 292h10m-5-5v10M196 35h10m-5-5v10"/>
+          </g>
+          <g stroke="#71937e" stroke-width=".85">
+            <circle cx="201" cy="196" r="126"/>
+            <g clip-path="url(#sphere-clip)" transform="rotate(-25 201 196)">
+              <ellipse cx="201" cy="196" rx="25" ry="126"/><ellipse cx="201" cy="196" rx="55" ry="126"/><ellipse cx="201" cy="196" rx="83" ry="126"/><ellipse cx="201" cy="196" rx="106" ry="126"/><ellipse cx="201" cy="196" rx="121" ry="126"/>
+              <ellipse cx="201" cy="92" rx="73" ry="18"/><ellipse cx="201" cy="118" rx="100" ry="25"/><ellipse cx="201" cy="153" rx="119" ry="30"/><ellipse cx="201" cy="195" rx="126" ry="32"/><ellipse cx="201" cy="237" rx="119" ry="30"/><ellipse cx="201" cy="272" rx="100" ry="25"/><ellipse cx="201" cy="299" rx="73" ry="18"/>
+            </g>
+          </g>
+          <g stroke="#285943" stroke-width="1.15">
+            <ellipse cx="305" cy="169" rx="25" ry="35" transform="rotate(28 305 169)"/>
+            <ellipse cx="305" cy="169" rx="36" ry="47" transform="rotate(28 305 169)" opacity=".4"/>
+            <path d="m307 168 47-29h22"/><circle cx="307" cy="168" r="4" fill="#285943" stroke="none"/>
+          </g>
+          <g fill="#71937e"><circle cx="131" cy="111" r="2.5"/><circle cx="134" cy="274" r="2.5"/><circle cx="241" cy="78" r="2.5"/></g>
+        </svg>
+        <div class="art-caption"><span class="small-cross">+</span><span>From perception to action.</span></div>
+      </div>
+      <div class="research-interests" aria-label="Research interests">
+        <span class="interests-label">Research interests</span>
+        <span>Vision–language–action</span>
+        <span>Tactile sensing</span>
+        <span>Dexterous manipulation</span>
+      </div>
+    </section>
 
-  <h2>Projects</h2>
-  <div class="project">
-    <h3>Robotics AI Project</h3>
-    <p>A project exploring interaction systems and sensor-based robot communication.</p>
-  </div>
+    <section class="section-grid" id="research" aria-labelledby="research-title">
+      <div class="section-heading">
+        <p class="eyebrow">Research</p>
+        <h2 id="research-title">Selected<br><em>work.</em></h2>
+        <p class="section-note">Learning from touch.<br>Transferring across embodiments.<br>Connecting perception and action.</p>
+        <p class="contribution-note">* Equal contribution</p>
+      </div>
+      <div class="publications">
+        <article class="publication" aria-labelledby="at-vla-title">
+          <div class="paper-meta"><span>CVPR 2026</span><span class="venue-highlight">Oral</span><span class="paper-topic">Visuotactile learning</span></div>
+          <h3 id="at-vla-title">AT-VLA</h3>
+          <p class="paper-title">Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models</p>
+          <p class="authors">Xiaoqi Li*, <strong>Muhe Cai*</strong>, Jiadong Xu, Juan Zhu, Hongwei Fan, Yan Shen, Guangrui Ren, Hao Dong</p>
+          <p class="paper-description">Bringing touch into pretrained VLA models while preserving their visual and language capabilities, enabling responsive control in contact-rich manipulation.</p>
+          <div class="paper-links" aria-label="AT-VLA resources">
+            <a href="https://arxiv.org/abs/2605.07308" target="_blank" rel="noopener">Paper</a>
+            <a href="https://sites.google.com/view/at-vla" target="_blank" rel="noopener">Project</a>
+            <a href="https://github.com/clorislili/AT-VLA" target="_blank" rel="noopener">Code</a>
+            <a href="assets/publications.bib" download>BibTeX</a>
+          </div>
+          <details class="contribution">
+            <summary>My contribution<span class="expand-icon" aria-hidden="true"></span></summary>
+            <div><p>I integrated Xense visuotactile sensors into the robot data collection and control system, aligning vision, robot states, actions, and tactile signals. I also investigated how to incorporate touch into pretrained VLA architectures while retaining their grounding and generalization capabilities.</p><p class="work-period">April – November 2025</p></div>
+          </details>
+        </article>
 
-  <div class="project">
-    <h3>Short-form Video Research</h3>
-    <p>Research on how short-form videos influence online community ecology and information cocoons.</p>
-  </div>
+        <article class="publication" aria-labelledby="sg2dex-title">
+          <div class="paper-meta"><span>Submitted to ICRA 2027</span><span class="paper-topic">Dexterous manipulation</span></div>
+          <h3 id="sg2dex-title">SG2Dex</h3>
+          <p class="paper-title">Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation</p>
+          <p class="authors"><strong>Muhe Cai*</strong>, Yi Wei*, Xiaoqi Li*, Kefei Zhu, Yan Shen, Chenrui Zhang, Jiafeng Xu, Ran Cheng, Hao Dong</p>
+          <p class="paper-description">Exploring how the knowledge in gripper-pretrained VLAs can transfer to dexterous hands through selective adaptation across embodiments.</p>
+          <details class="contribution">
+            <summary>My contribution<span class="expand-icon" aria-hidden="true"></span></summary>
+            <div><p>I studied which components transfer between gripper and dexterous-hand data, proposing separate modeling and asymmetric attention. I proposed soft supervision to preserve and adapt vision–language capabilities under cross-embodiment shifts, and investigated hardware, control, and data collection bottlenecks in dexterous-hand experiments.</p><p class="work-period">February – September 2026</p></div>
+          </details>
+        </article>
 
-  <h2>Skills</h2>
-  <p>C++, Python, Docker, Linux, LaTeX, Academic Writing</p>
+        <article class="publication" aria-labelledby="imagine-title">
+          <div class="paper-meta"><span>ICRA 2026</span><span class="paper-topic">3D imitation learning</span></div>
+          <h3 id="imagine-title">Imagine2Act</h3>
+          <p class="paper-title">Leveraging Object-Action Motion Consistency from Imagined Goals for Robotic Manipulation</p>
+          <p class="authors">Liang Heng*, Jiadong Xu*, Yiwen Wang*, Xiaoqi Li*, <strong>Muhe Cai</strong>, Yan Shen, Juan Zhu, Guanghui Ren, Hao Dong</p>
+          <p class="paper-description">Connecting imagined goal states with robot actions through 3D geometry and object–action consistency for precise manipulation.</p>
+          <div class="paper-links" aria-label="Imagine2Act resources">
+            <a href="https://arxiv.org/abs/2509.17125" target="_blank" rel="noopener">Paper</a>
+            <a href="https://sites.google.com/view/imagine2act" target="_blank" rel="noopener">Project</a>
+            <a href="https://github.com/LiangHeng121/Imagine2Act" target="_blank" rel="noopener">Code</a>
+            <a href="assets/publications.bib" download>BibTeX</a>
+          </div>
+          <details class="contribution">
+            <summary>My contribution<span class="expand-icon" aria-hidden="true"></span></summary>
+            <div><p>I helped develop a 3D imitation learning architecture that uses imagined goals and geometric representations as priors for target states. I studied the relationship between object motion and robot actions, enabling policies to reason about how objects should move and how robots can induce that motion.</p><p class="work-period">May – September 2025</p></div>
+          </details>
+        </article>
+      </div>
+    </section>
 
-  <h2>Contact</h2>
-  <p>Email: <a href="mailto:caicai0052@gmail.com">caicai0052@gmail.com</a></p>
-  <p>GitHub: <a href="https://github.com/caicai0052">@caicai0052</a></p>
+    <section class="section-grid background-section" id="background" aria-labelledby="background-title">
+      <div class="section-heading"><p class="eyebrow">Background</p><h2 id="background-title">A little<br><em>context.</em></h2></div>
+      <div class="background-content">
+        <div class="background-entry">
+          <div class="entry-heading"><p class="eyebrow">Education</p><p class="date">Sep 2024 – Jun 2028 (expected)</p></div>
+          <h3>Peking University</h3>
+          <p class="entry-role">Computer Science and Technology · Yuanpei College</p>
+          <p>Undergraduate studies in computer science, with a research focus on robot learning and physical interaction.</p>
+        </div>
+        <div class="background-entry">
+          <div class="entry-heading"><p class="eyebrow">Research experience</p><p class="date">Apr 2025 – Sep 2026</p></div>
+          <h3>Hao Dong’s Group</h3>
+          <p class="entry-role">CFCS, Peking University · PKU–AgiBot Joint Lab</p>
+          <p>Research with <a class="inline-link" href="https://zsdonghao.github.io/" target="_blank" rel="noopener">Prof. Hao Dong</a> on visuotactile learning, 3D imitation learning, and transferring vision–language–action models to dexterous hands.</p>
+        </div>
+        <div class="honors">
+          <h3 class="eyebrow">Honors &amp; awards</h3>
+          <ul>
+            <li><div><span>Outstanding Research Award</span><small>Peking University</small></div><span class="date">2025–2026</span></li>
+            <li><div><span>Academic Innovation Award</span><small>Peking University</small></div><span class="date">2025–2026</span></li>
+            <li><div><span>Freshman Scholarship</span><small>Peking University</small></div><span class="date">2024</span></li>
+            <li><div><span>First Prize, Chinese Biology Olympiad</span><small>National Training Team</small></div><span class="date">2023</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s talk <em>robotics.</em></h2></div>
+      <div class="contact-content">
+        <p>I’m happy to connect with people working on robot learning, tactile sensing, and dexterous manipulation.</p>
+        <a class="email-link" href="mailto:caimuhe@stu.pku.edu.cn">caimuhe@stu.pku.edu.cn</a>
+        <div class="contact-links"><button class="copy-email" type="button" hidden>Copy email</button><a href="https://github.com/Tsai0052" target="_blank" rel="noopener">GitHub</a><a href="assets/muhe-cai-cv.pdf" target="_blank" rel="noopener">Curriculum vitae</a></div>
+        <span id="copy-status" class="sr-only" role="status" aria-live="polite"></span>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><p>© <span id="year">2026</span> Muhe Cai</p><p>Peking University · Beijing</p><a href="#home">Back to top</a></footer>
 </body>
 </html>

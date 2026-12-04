@@ -1,67 +1,43 @@
-# Tsai0052.github.io
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhe Cai | Personal Homepage</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 850px;
-      margin: 60px auto;
-      padding: 0 20px;
-      line-height: 1.7;
-      color: #222;
-    }
-    h1 {
-      font-size: 42px;
-      margin-bottom: 5px;
-    }
-    h2 {
-      margin-top: 40px;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 6px;
-    }
-    a {
-      color: #0066cc;
-      text-decoration: none;
-    }
-    .subtitle {
-      color: #666;
-      font-size: 18px;
-    }
-    .project {
-      margin-bottom: 20px;
-    }
-  </style>
-</head>
-<body>
-  <h1>Muhe Cai</h1>
-  <p class="subtitle">Student · English Literature · Robotics AI</p>
+# Muhe Cai
 
-  <h2>About Me</h2>
-  <p>
-    Hi, I’m Muhe Cai. I’m interested in English literature, robotics AI,
-    short-form video culture, and human-computer interaction.
-  </p>
+Personal academic website for Muhe Cai, a Computer Science undergraduate at Peking University.
 
-  <h2>Projects</h2>
-  <div class="project">
-    <h3>Robotics AI Project</h3>
-    <p>A project exploring interaction systems and sensor-based robot communication.</p>
-  </div>
+Plain HTML, CSS, and a small progressive-enhancement script. No build step, dependencies, analytics, or external font requests. The page works without JavaScript.
 
-  <div class="project">
-    <h3>Short-form Video Research</h3>
-    <p>Research on how short-form videos influence online community ecology and information cocoons.</p>
-  </div>
+## Preview
 
-  <h2>Skills</h2>
-  <p>C++, Python, Docker, Linux, LaTeX, Academic Writing</p>
+From this directory:
 
-  <h2>Contact</h2>
-  <p>Email: <a href="mailto:caicai0052@gmail.com">caicai0052@gmail.com</a></p>
-  <p>GitHub: <a href="https://github.com/caicai0052">@caicai0052</a></p>
-</body>
-</html>
+```sh
+python -m http.server 4173 --bind 127.0.0.1
+```
+
+Open http://127.0.0.1:4173.
+
+## Update
+
+- Edit biography, publications, contributions, dates, and awards in `index.html`.
+- Change typography, colors, and responsive layout in `styles.css`.
+- Replace `assets/muhe-cai-cv.pdf` when the CV changes.
+- Keep citation records in `assets/publications.bib` in sync with the CV.
+- Publication status is recorded as supplied in the CV. SG2Dex is submitted to ICRA 2027; it is not listed as accepted.
+
+## Hosting
+
+Designed for https://tsai0052.github.io/ using GitHub Pages from the root of the `main` branch. `.nojekyll` allows static files to be served directly. To publish, merge reviewed changes into the configured Pages source branch.
+
+## Content sources
+
+Biography, education, research contributions, awards, and publication status come from the supplied English CV (`backbone_en/main.tex`, `main.pdf`, and `pub.bib`). The previous homepage was not used as a content or design source.
+
+Official references for paper metadata and resource links:
+
+- [AT-VLA on arXiv](https://arxiv.org/abs/2605.07308)
+- [AT-VLA project](https://sites.google.com/view/at-vla)
+- [AT-VLA code](https://github.com/clorislili/AT-VLA)
+- [Imagine2Act on arXiv](https://arxiv.org/abs/2509.17125)
+- [Imagine2Act project](https://sites.google.com/view/imagine2act)
+- [Imagine2Act code](https://github.com/LiangHeng121/Imagine2Act)
+- [Hao Dong’s academic homepage](https://zsdonghao.github.io/)
+
+The decorative surface illustration is an original SVG, not a visualization of experimental results.
