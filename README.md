@@ -28,6 +28,8 @@ The footer automatically displays the latest modification time of the page and i
 
 Designed for https://tsai0052.github.io/ using GitHub Pages from the root of the `main` branch. `.nojekyll` allows static files to be served directly. To publish, merge reviewed changes into the configured Pages source branch.
 
+Before committing a release, run `node scripts/update-asset-versions.mjs`. This updates the CSS and JavaScript URLs with hashes of their contents, so a browser loading new HTML does not reuse cached assets from an earlier release. Re-running it without asset changes leaves the HTML untouched.
+
 ## Content sources
 
 Biography, education, awards, and publication metadata come from the supplied English CV (`backbone_en/main.tex`, `main.pdf`, and `pub.bib`). The user’s subsequent corrections take precedence, including the third-year status and current research focus. The previous homepage was not used as a content or design source.
