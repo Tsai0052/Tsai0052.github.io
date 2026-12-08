@@ -19,7 +19,7 @@ Open http://127.0.0.1:4173.
 - Edit biography, publications, dates, and awards in `index.html`.
 - Change typography, colors, and responsive layout in `styles.css`.
 - Replace `assets/muhe-cai-cv.pdf` when the CV changes.
-- Keep citation records in `assets/publications.bib` in sync with the CV.
+- Edit citation records in `assets/publications.bib`, then run `node scripts/generate-citations.mjs` to refresh the committed pages in `citations/`. Each BibTeX link opens a separate black page showing only that paper's citation; it does not download a file. These pages work without JavaScript.
 - SG2Dex’s submission status is intentionally omitted from the homepage.
 
 The footer automatically displays the latest modification time of the page and its linked local assets (CSS, JavaScript, photo, CV, citations, and favicon), formatted in Asia/Shanghai time. It checks on page load and when the tab becomes visible again, using lightweight same-origin HEAD requests and the [Last-Modified response header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Last-Modified). The local Python server returns filesystem modification times; hosting services may return deployment times instead. If no valid timestamp is available, the label stays hidden instead of showing the current visit time. The standalone CV source outside the site must still be copied into `assets` when it changes.
@@ -38,6 +38,8 @@ Official references for paper metadata and resource links:
 
 - [AT-VLA on arXiv](https://arxiv.org/abs/2605.07308)
 - [SG2Dex project](https://sg2dex.caicai0052.workers.dev/)
+- [SG2Dex on arXiv](https://arxiv.org/abs/2612.08689)
+- [SG2Dex code](https://github.com/QyroTech/SG2Dex)
 - [AT-VLA code](https://github.com/clorislili/AT-VLA)
 - [Imagine2Act on arXiv](https://arxiv.org/abs/2509.17125)
 - [Imagine2Act project](https://sites.google.com/view/imagine2act)
